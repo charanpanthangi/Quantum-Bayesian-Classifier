@@ -1,0 +1,10 @@
+<svg width="300" height="220" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="220" fill="white" />
+  <text x="20" y="30" font-size="16" font-family="Arial">Accuracy comparison</text>
+  <rect x="80" y="80" width="40" height="100" fill="#3366cc" />
+  <rect x="160" y="90" width="40" height="90" fill="#cc6633" />
+  <text x="82" y="195" font-size="12" font-family="Arial">Classical</text>
+  <text x="165" y="195" font-size="12" font-family="Arial">Quantum</text>
+  <text x="85" y="75" font-size="12" font-family="Arial">0.90</text>
+  <text x="165" y="85" font-size="12" font-family="Arial">0.88</text>
+</svg>

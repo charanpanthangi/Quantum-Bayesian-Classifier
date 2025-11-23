@@ -1,0 +1,14 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="250" fill="white" />
+  <text x="20" y="30" font-size="16" font-family="Arial">Predictive distributions</text>
+  <polyline fill="none" stroke="#3366cc" stroke-width="2" points="50,200 80,195 110,180 140,150 170,120 200,90 230,70 260,60 290,55 320,50 350,45" />
+  <polyline fill="none" stroke="#cc6633" stroke-width="2" stroke-dasharray="4,4" points="50,200 80,193 110,175 140,145 170,115 200,88 230,68 260,58 290,54 320,50 350,48" />
+  <line x1="50" y1="210" x2="350" y2="210" stroke="black" />
+  <line x1="50" y1="210" x2="50" y2="40" stroke="black" />
+  <text x="55" y="230" font-size="12" font-family="Arial">x</text>
+  <text x="15" y="60" font-size="12" font-family="Arial">P(y=1|x)</text>
+  <rect x="60" y="180" width="12" height="6" fill="#3366cc" />
+  <text x="80" y="186" font-size="12" font-family="Arial">Classical Bayes</text>
+  <rect x="60" y="200" width="12" height="6" fill="#cc6633" />
+  <text x="80" y="206" font-size="12" font-family="Arial">Quantum Bayes</text>
+</svg>
